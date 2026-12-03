@@ -1,5 +1,65 @@
 [
   {
+    "store": "قرين فالي",
+    "discount": "30%",
+    "category": "عروض",
+    "expiry": "صالح حتى: 31/12/2026",
+    "description": "خصم30%",
+    "img": "https://www.riyadbank.com/documents/20121/0/Green Valley Logo.png/cadaf42f-3252-0c6d-b2fa-a939ced45a89",
+    "link": "https://www.riyadbank.com/green-valley",
+    "promo": "",
+    "_bank": "riyadh",
+    "_updated": "2026-12-03 00:04"
+  },
+  {
+    "store": "موجيستا",
+    "discount": "15%",
+    "category": "عروض",
+    "expiry": "صالح حتى: 31/12/2026",
+    "description": "خصم 15%",
+    "img": "https://www.riyadbank.com/documents/20121/0/Mugista Cafe.jpeg/bf1f392d-3087-4209-1150-050b0c97f453",
+    "link": "https://www.riyadbank.com/mugista",
+    "promo": "",
+    "_bank": "riyadh",
+    "_updated": "2026-12-03 00:04"
+  },
+  {
+    "store": "ساق كافيه",
+    "discount": "25%",
+    "category": "عروض",
+    "expiry": "صالح حتى: 31/12/2026",
+    "description": "خصم 25%",
+    "img": "https://www.riyadbank.com/documents/20121/0/SAQ1.png/54e4b8c7-a6de-7e4e-4530-184312117e15",
+    "link": "https://www.riyadbank.com/saq-coffee",
+    "promo": "",
+    "_bank": "riyadh",
+    "_updated": "2026-12-03 00:04"
+  },
+  {
+    "store": "دبل ثري",
+    "discount": "20%",
+    "category": "عروض",
+    "expiry": "صالح حتى: 01/11/2027",
+    "description": "خصم 20%",
+    "img": "https://www.riyadbank.com/documents/20121/0/dubl1.jpg/90904b27-c07c-1c0f-6fd3-b63368871c06",
+    "link": "https://www.riyadbank.com/double-three",
+    "promo": "",
+    "_bank": "riyadh",
+    "_updated": "2026-12-03 00:04"
+  },
+  {
+    "store": "بوبز",
+    "discount": "",
+    "category": "عروض",
+    "expiry": "صالح حتى: 31/07/2027",
+    "description": "اطلب كوب قهوة والكوب الثاني علينا أو حلى وكوب القهوة علينا",
+    "img": "https://www.riyadbank.com/documents/20121/0/Bubz.jpg/06e84f7c-f7bf-b89f-1866-88818b253c46",
+    "link": "https://www.riyadbank.com/bubz-caf%C3%A9",
+    "promo": "",
+    "_bank": "riyadh",
+    "_updated": "2026-12-03 00:04"
+  },
+  {
     "store": "صالون الرعاية التجميلية",
     "discount": "",
     "category": "عروض",
@@ -9,7 +69,7 @@
     "link": "https://www.riyadbank.com/beauty-care-spa11",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "استرداد نقدي من فيزا سيجنتشر",
@@ -21,7 +81,7 @@
     "link": "https://www.riyadbank.com/cashback",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "لدينه",
@@ -33,7 +93,7 @@
     "link": "https://www.riyadbank.com/Ladeena",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "نكهة المشروب",
@@ -45,7 +105,7 @@
     "link": "https://www.riyadbank.com/drinks-aroma",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "الحملة كيتا",
@@ -57,7 +117,7 @@
     "link": "https://www.riyadbank.com/keeta-campaign",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "مجمع بدائل الجراحة الطبي",
@@ -69,7 +129,7 @@
     "link": "https://www.riyadbank.com/badayil",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "نادي جدة لليخوت",
@@ -81,7 +141,7 @@
     "link": "https://www.riyadbank.com/yacht-club",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "د. خالد إدريس",
@@ -93,7 +153,7 @@
     "link": "https://www.riyadbank.com/dr-khalid-edress-offer",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "Amazon 11.11",
@@ -105,7 +165,7 @@
     "link": "https://www.riyadbank.com/amazon3",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "Keemart",
@@ -117,7 +177,7 @@
     "link": "https://www.riyadbank.com/keemart-campaign",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "فوغا كلوسيت",
@@ -129,7 +189,7 @@
     "link": "https://www.riyadbank.com/vogacloset4",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "Treat Luxury Spa",
@@ -141,7 +201,7 @@
     "link": "https://www.riyadbank.com/treat-luxury-spa",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "تطبيق ميلا للاحتفالات",
@@ -153,7 +213,7 @@
     "link": "https://www.riyadbank.com/mila-celebration-app",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "ورويك",
@@ -165,7 +225,7 @@
     "link": "https://www.riyadbank.com/warwick-hotel",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "مدارس نخيل الكثبان العالمية",
@@ -177,7 +237,7 @@
     "link": "https://www.riyadbank.com/dunes-palms-international-schools",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "درايف 7",
@@ -189,7 +249,7 @@
     "link": "https://www.riyadbank.com/drive-7",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "جرين سبوت",
@@ -201,7 +261,7 @@
     "link": "https://www.riyadbank.com/green-spot",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "وايت كلينيك",
@@ -213,7 +273,7 @@
     "link": "https://www.riyadbank.com/white-clinic",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "تكته",
@@ -225,7 +285,7 @@
     "link": "https://www.riyadbank.com/tktah-app1",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "فانز باس",
@@ -237,7 +297,7 @@
     "link": "https://www.riyadbank.com/Fanspass",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "فرش",
@@ -249,7 +309,7 @@
     "link": "https://www.riyadbank.com/madareem",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "فندق مداريم",
@@ -261,7 +321,7 @@
     "link": "https://www.riyadbank.com/madareem",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "مو نيل سبا",
@@ -273,7 +333,7 @@
     "link": "https://www.riyadbank.com/mo-nail-spa-snd",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "مالتيبل سكيلز للتدريب",
@@ -285,7 +345,7 @@
     "link": "https://www.riyadbank.com/multiple-skills",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "مجوهرات الإبريز",
@@ -297,7 +357,7 @@
     "link": "https://www.riyadbank.com/ebreez-jewelry",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "جايلا",
@@ -309,7 +369,7 @@
     "link": "https://www.riyadbank.com/jayla",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "أيا عباية",
@@ -321,7 +381,7 @@
     "link": "https://www.riyadbank.com/aya-abaya",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "SYS",
@@ -333,7 +393,7 @@
     "link": "https://www.riyadbank.com/sys",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "موج فون",
@@ -345,7 +405,7 @@
     "link": "https://www.riyadbank.com/moog-phone",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "مجوهرات بن طالب",
@@ -357,7 +417,7 @@
     "link": "https://www.riyadbank.com/bin-talib-jewelry",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "فايندرا",
@@ -369,7 +429,7 @@
     "link": "https://www.riyadbank.com/fayendra",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "لمسات للتزيين النسائي",
@@ -381,7 +441,7 @@
     "link": "https://www.riyadbank.com/lamasat-spa",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "هيكسا باور",
@@ -393,7 +453,7 @@
     "link": "https://www.riyadbank.com/hexa-power",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "مدارس أوك وود العالمية",
@@ -405,7 +465,7 @@
     "link": "https://www.riyadbank.com/oakwood-international-schools",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "خدمة ركن السيارات",
@@ -417,7 +477,7 @@
     "link": "https://www.riyadbank.com/free-valet-parking",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "ابدأ رحلتك براحة!",
@@ -429,7 +489,7 @@
     "link": "https://www.riyadbank.com/start-your-trip-with-ease",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "همّه تك",
@@ -441,7 +501,7 @@
     "link": "hemah-tech",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "مجوهرات عبدالله الأريش",
@@ -453,7 +513,7 @@
     "link": "https://www.riyadbank.com/abdullah-alarbash-jewelry",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "وكف",
@@ -465,7 +525,7 @@
     "link": "https://www.riyadbank.com/wacafe",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "دربي",
@@ -477,7 +537,7 @@
     "link": "https://www.riyadbank.com/darbi",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "سيلين",
@@ -489,7 +549,7 @@
     "link": "https://www.riyadbank.com/selene-offer",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "ايريا25",
@@ -501,7 +561,7 @@
     "link": "https://www.riyadbank.com/area25",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "Message of change Training Center",
@@ -513,7 +573,7 @@
     "link": "https://www.riyadbank.com/message-of-change-training-center",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "همّه",
@@ -525,7 +585,7 @@
     "link": "https://www.riyadbank.com/hemah",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "مركز رسالة تغيير للتدريب",
@@ -537,7 +597,7 @@
     "link": "https://www.riyadbank.com/message-of-change-training-center",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "المطار",
@@ -549,7 +609,7 @@
     "link": "https://www.riyadbank.com/almatar",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "الفلتر الذهبي",
@@ -561,7 +621,7 @@
     "link": "https://www.riyadbank.com/golden-filter",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "موفنبيك",
@@ -573,7 +633,7 @@
     "link": "https://www.riyadbank.com/movenpick-l-residences",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "فندق المنى كريم",
@@ -585,7 +645,7 @@
     "link": "https://www.riyadbank.com/almuna-kareem-hotel",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "نادي نكست الرياضي",
@@ -597,7 +657,7 @@
     "link": "https://www.riyadbank.com/next-wellness-club",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "أرضيات الفارس",
@@ -609,7 +669,7 @@
     "link": "https://www.riyadbank.com/alfares-floors1",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "لاسوران بيوتي سبا",
@@ -621,7 +681,7 @@
     "link": "https://www.riyadbank.com/lasuran-beauty-spa",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "اليزيه الطبي",
@@ -633,7 +693,7 @@
     "link": "https://www.riyadbank.com/elyzee-medical",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "اورا",
@@ -645,7 +705,7 @@
     "link": "https://www.riyadbank.com/aura1",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "عيادات لايف ويز",
@@ -657,7 +717,7 @@
     "link": "https://www.riyadbank.com/life-way-s-clinic",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "الترا شيلد",
@@ -669,7 +729,7 @@
     "link": "https://www.riyadbank.com/ultra-shield",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "محمصة الرياض",
@@ -681,7 +741,7 @@
     "link": "https://www.riyadbank.com/arriyadh-roaster",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   },
   {
     "store": "فلورينا",
@@ -693,6 +753,6 @@
     "link": "https://www.riyadbank.com/florina-15-v2",
     "promo": "",
     "_bank": "riyadh",
-    "_updated": "2026-12-01 18:48"
+    "_updated": "2026-12-03 00:04"
   }
 ]
