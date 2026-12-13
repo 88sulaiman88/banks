@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "store": "كلارو",
+    "discount": "50%",
+    "category": "سيارات وخدمات",
+    "expiry": "23 يونيو 2027",
+    "description": "بنقطتين استمتع بخصم 50% على خدمات الغسيل لدى تطبيق كلارو",
+    "img": "https://www.alinma.com/-/media/ExtraImages/Claro.png",
+    "link": "https://www.alinma.com/ar/Media-Campaigns/Stores/Cars-Accessories-and-Services/Claro",
+    "promo": "",
+    "_bank": "inma",
+    "_updated": "2026-12-13 15:45"
+  }
+]
