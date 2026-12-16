@@ -1,5 +1,29 @@
 [
   {
+    "store": "لومار",
+    "discount": "25%",
+    "category": "تسوق",
+    "expiry": "20 ديسمبر 2026",
+    "description": "استمتع بخصم 25% على التصاميم الخاصة و 30% على الاكسسوارات الرجالية لدى متاجر لومار عند الدفع ببطاقات البنك السعودي الفرنسي المؤهلة الائتمانية أو مدى",
+    "img": "https://bsf.sa/ContentFiles/13191Image.jpg?",
+    "link": "https://bsf.sa/arabic/personal/cards/offers/shopping/lomar",
+    "promo": "",
+    "_bank": "bsf",
+    "_updated": "2026-12-16 13:33"
+  },
+  {
+    "store": "غرينتا هب",
+    "discount": "25%",
+    "category": "ترفيه",
+    "expiry": "31 يناير 2027",
+    "description": "احصل على خصم 25% على التذاكر عبر غرينتا هب عند الدفع ببطاقات البنك السعودي الفرنسي الائتمانية",
+    "img": "https://bsf.sa/ContentFiles/13190Image.jpg?",
+    "link": "https://bsf.sa/arabic/personal/cards/offers/entertainment/grintahub",
+    "promo": "",
+    "_bank": "bsf",
+    "_updated": "2026-12-16 13:33"
+  },
+  {
     "store": "إكسترا",
     "discount": "20%",
     "category": "تسوق",
@@ -9,7 +33,7 @@
     "link": "https://bsf.sa/arabic/personal/cards/offers/shopping/extra",
     "promo": "",
     "_bank": "bsf",
-    "_updated": "2026-12-15 21:33"
+    "_updated": "2026-12-16 13:33"
   },
   {
     "store": "النهدي",
@@ -21,7 +45,7 @@
     "link": "https://bsf.sa/arabic/personal/cards/offers/live-well/nahdi",
     "promo": "",
     "_bank": "bsf",
-    "_updated": "2026-12-15 21:33"
+    "_updated": "2026-12-16 13:33"
   },
   {
     "store": "AliExpress",
@@ -33,7 +57,7 @@
     "link": "https://bsf.sa/arabic/personal/cards/offers/shopping/aliexpress",
     "promo": "",
     "_bank": "bsf",
-    "_updated": "2026-12-15 21:33"
+    "_updated": "2026-12-16 13:33"
   },
   {
     "store": "كالو",
@@ -45,7 +69,7 @@
     "link": "https://bsf.sa/arabic/personal/cards/offers/restaurants/calo",
     "promo": "",
     "_bank": "bsf",
-    "_updated": "2026-12-15 21:33"
+    "_updated": "2026-12-16 13:33"
   },
   {
     "store": "الخطوط الجوية القطرية",
@@ -57,7 +81,7 @@
     "link": "https://bsf.sa/arabic/personal/cards/offers/travel/qatar-airways",
     "promo": "",
     "_bank": "bsf",
-    "_updated": "2026-12-15 21:33"
+    "_updated": "2026-12-16 13:33"
   },
   {
     "store": "أتاشيه",
@@ -69,30 +93,6 @@
     "link": "https://bsf.sa/arabic/personal/cards/offers/restaurants/attach233",
     "promo": "",
     "_bank": "bsf",
-    "_updated": "2026-12-15 21:33"
-  },
-  {
-    "store": "دربي",
-    "discount": "20%",
-    "category": "سفر",
-    "expiry": "31 ديسمبر 2026",
-    "description": "احصل على خصم 20% على خدمات دربي للسائق والاستقبال والمساعدة لكبار الشخصيات عند الدفع ببطاقات البنك السعودي الفرنسي",
-    "img": "https://bsf.sa/ContentFiles/13127Image.png?",
-    "link": "https://bsf.sa/arabic/personal/cards/offers/travel/darbi",
-    "promo": "",
-    "_bank": "bsf",
-    "_updated": "2026-12-15 21:33"
-  },
-  {
-    "store": "طيران الإمارات",
-    "discount": "7%",
-    "category": "سفر",
-    "expiry": "10 ديسمبر 2026",
-    "description": "احصل على خصم يصل إلى 7% على السعر الأساسي لرحلات الذهاب والعودة على طيران الإمارات عند الدفع ببطاقات البنك السعودي الفرنسي الائتمانية",
-    "img": "https://bsf.sa/ContentFiles/13126Image.png?",
-    "link": "https://bsf.sa/arabic/personal/cards/offers/travel/emirates",
-    "promo": "",
-    "_bank": "bsf",
-    "_updated": "2026-12-15 21:33"
+    "_updated": "2026-12-16 13:33"
   }
 ]
