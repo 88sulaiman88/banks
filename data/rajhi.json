@@ -9,7 +9,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Food-and-Beverage/Captain-chef",
     "promo": "ARB",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:24"
+    "_updated": "2026-12-29 09:09"
   },
   {
     "store": "هنقرستيشن",
@@ -21,7 +21,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Food-and-Beverage/Hungerstation",
     "promo": "ARBPlus",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:24"
+    "_updated": "2026-12-29 09:09"
   },
   {
     "store": "تكافل",
@@ -33,7 +33,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Takaful",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:24"
+    "_updated": "2026-12-29 09:10"
   },
   {
     "store": "ليو جو",
@@ -45,7 +45,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Liu-Jo",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:24"
+    "_updated": "2026-12-29 09:10"
   },
   {
     "store": "كوتش",
@@ -57,7 +57,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Coach",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:24"
+    "_updated": "2026-12-29 09:10"
   },
   {
     "store": "شوب كاش",
@@ -69,7 +69,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/ShopCash",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:24"
+    "_updated": "2026-12-29 09:10"
   },
   {
     "store": "روسا كلارا",
@@ -81,7 +81,751 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Rosa-Clara",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:24"
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "مستر مندوب",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "الآن مكافاة تعطيك 150 نقطة لكل طلب مكتمل لدى تطبيق مستر مندوب باستخدام رقم الجوال الخاص بك والمسجل لدى برنامج مكافأة!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2025/Oct/mr-mandoob/mr-mandoob-logo.jpg?h=160&iar=0&w=380&hash=D4634AEF730162393893A772F0CAF6E9",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Mr-Mandoob",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "المطار",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "يمكنك اكتساب 10 نقاط مكافأة على كل 1 ريال تنفقه على حجوزات الفنادق \r\nيمكنك اكتساب 5 نقاط مكافأة على كل 1 ريال تنفقه على حجوزات الطيران\r\n",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/about-alrajhi-bank/offers/Deals-and-discounts/2023/Jan/logo-feb/almatar_logo_360x160.png?h=160&iar=0&w=360&hash=303B296897E398D8F83BE6E1489C9AF4",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/almatar",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "الخطوط الجوية التركية - Miles&Smiles",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "حول نقاط مكافأة إلى أميال  Miles&Smiles وسوف تحصل على 1 ميل مقابل كل 20 نقطة مكافأة",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/Jan2026/turkishAirlines/turkishAirlines.jpg?h=160&iar=0&w=380&hash=2AB2C82FCC2541B15AEA95894E466485",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Turkish-Airlines-Miles-and-Smiles",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "غرينتا هب",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "الآن مكافأة تعطيك 10 نقاط لكل (1 ريال) لدى غرينتا هب \r\nباستخدام رقم الجوال الخاص بك والمسجل لدى برنامج مكافأة\r\n\r\n",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/July2026/PT_GRH_001-01.jpg?h=160&iar=0&w=380&hash=BB3A9CCA4981FBFFEAD05A1DC9001887",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/GrintaHub",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "لولا كساديمونت",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "استمتع بتجربة تسوق مميزة مع لولا كساديمونت، واكسب 8 نقاط مكافأة مقابل كل ريال تنفقه لدى فروع لولا كساديمونت.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/June-2026/Lola-Casademunt/Lola-Casademunt.jpg?h=160&iar=0&w=360&hash=F681D1D1E9949AC5B7D831349A4B5B65",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Lola-Casademunt",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "Radisson Rewards",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "برنامج مكافأة يوفر لك الآن سهولة تحويل نقاط مكافأة الى Radisson Rewards والاستمتاع بتجربة استثنائية لم يسبق لها مثيل.  ",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2025/Radission-Log.jpg?h=160&iar=0&w=380&hash=9B4D4517E55086F5847A440BABEFAA05",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/RdissonBlue",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "كيت سبيد",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "تسوق الآن مع كيت سبيد واكسب نقاط مكافأة! \r\n\r\nاستمتع بتجربة تسوق مميزة مع كيت سبيد، واكسب 8 نقاط مكافأة مقابل كل ريال تنفقه لدى فروع كيت سبيد.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/June-2026/web/logo-05-(1).jpg?h=160&iar=0&w=360&hash=8B38642999381D0F63E017741EE3C52B",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Kate-Spade",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "طيران اديل",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "برنامج مكافأة يوفر لك الآن سهولة كسب نقاط مكافأة عن طريق تطبيق وموقع طيران اديل، والاستمتاع بتجربة استثنائية لم يسبق لها مثيل.\r\n\r\n",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/Sep-2026/ND-96/flyadeal/flyadeal.jpg?h=160&iar=0&w=380&hash=39537212439E12116EC65F1DE1A4A5D9",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/flyadeal",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "ام سي ام",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "تسوق الآن مع ام سي ام واكسب نقاط مكافأة! \r\n\r\nاستمتع بتجربة تسوق مميزة مع ام سي ام، واكسب 8 نقاط مكافأة مقابل كل ريال تنفقه لدى فروع ام سي ام.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/June-2026/web/logo-03-(1).jpg?h=160&iar=0&w=360&hash=1F370E8FCFB5B58DAC88DFC664578823",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/MCM",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "الدهام للساعات",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "اكسب  6 نقاط مكافأة لكل 1 ريال تصرفه لدى  متاجر الدهام للساعات\r\n\r\nيسري العرض من 12 يناير حتى 31 ديسمبر 2026. ",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2025/Sep-2025/aldaham/aldaham-logo.jpg?h=160&iar=0&w=380&hash=94DD82C313A1EEF8269886FD85296638",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Aldaham-Watches",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "صيدليات وايتس",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "الآن مكافأة تعطيك 5 نقاط لكل 1 ريال لدى صيدليات وايتس \r\nبإستخدام رقم الجوال الخاص بك والمسجل لدى برنامج مكافأة!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/August-2026/whites-pharmacy/logo-01w.jpg?h=160&iar=0&w=380&hash=53D4E78636D15463B84C5729F1F41D2F",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Whites-Pharmacy",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "ياقوت",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "اكسب حتى 25,000 نقطة مكافأة لدى تطبيق ياقوت\r\n\r\nضاعف نقاط مكافأة الآن بسهولة عن طريق تطبيق ياقوت، والاستمتاع بتجربة استثنائية لم يسبق لها مثيل.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2025/June/Yaqoot.jpg?h=160&iar=0&w=380&hash=5014DD8556425E16F73BA43CC8504E42",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Yaqoot",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "ميستيك",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "مع ميستيك اكسب نقاط مكافأة! \r\n\r\nاختار المجوهرات المفضلة من ميستيك، واكسب 4 نقاط مكافأة مقابل كل ريال يتم إنفاقه لدى فروع ميستيك.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/August/web/logo-10-(1).jpg?h=160&iar=0&w=360&hash=812D83914D7BE6493279B2CCCE05C1C6",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Mystique",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "لي موجي",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "تسوّق من لي موجي واكسب نقاط مكافأة \r\n\r\nاكسب 4 نقاط مكافأة مقابل كل ريال تنفقه لدى فروع لي موجي.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/August/web/logo-04-(3).jpg?h=160&iar=0&w=360&hash=07E8EAC190797073BD1D3C8114764AFE",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Le-Moje",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "تطبيق شورى",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "يمكنك اكتساب  10 نقاط مكافأة على كل 1 ريال سعودي تنفقه على الاستشارات والخدمات القانونية من خلال تطبيق شورى\r\n\r\nيسري العرض من 17 نوفمبر 2025 حتى 31 ديس...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2025/Nov-2025/shwra/shwraLogo.jpg?h=160&iar=0&w=380&hash=044EDF39C805B475D5B5F5D0717F34AE",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Shwra-App",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "فنادق و منتجعات IHG",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "برنامج مكافأة يوفر لك الآن سهولة تحويل نقاط مكافأة إلى IHG One Rewards (فنادق و منتجعات IHG)، والاستمتاع بتجربة استثنائية لم يسبق لها مثيل.\r\n\r\nيسري ال...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/Feb-2026/IHG/IHG.jpg?h=160&iar=0&w=380&hash=F6F6E6D4AA9D5F8C3B19791E79569685",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/IHG",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "ذا شفز",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "يمكنك اكتساب 3 نقاط مكافأة على كل ريال سعودي تنفقه على مشترياتك من خلال تطبيق ذا شفز",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2025/Logo-the-chefz.png?h=261&iar=0&w=381&hash=F64660908C66ADF07018E2C0926223CD",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/the-chefz-app",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "سنوي فورست",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "الآن مكافاة تعطيك 5 نقاط لكل (1 ريال) لدى سنوي فورست باستخدام رقم الجوال الخاص بك والمسجل لدى برنامج مكافأة",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2025/SNOWY.jpg?h=917&iar=0&w=1362&hash=DD5A1D9D858CB4AF923BEC1A306F2433",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/SNOWY",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "ذيب",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "الآن مكافاة تعطيك 15 نقاط لكل 1  لدى فروع والتطبيق وموقع الإلكتروني لدى ذيب لتأجير السيارات\r\nبإستخدام رقم الجوال الخاص بك والمسجل لدى برنامج مكافأة! \r...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/Feb-2026/theeb/theeb.jpg?h=160&iar=0&w=380&hash=9FC76458685809C5F12DD3A30964CEDD",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Theeb",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "حديقة الترامبولين المدقع",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "الآن مكافاة تعطيك 5 نقاط لكل (1 ريال) لدى حديقة الترامبولين المدقع باستخدام رقم الجوال الخاص بك والمسجل لدى برنامج مكافأة",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2025/PT_EXT_BAN.jpg?h=917&iar=0&w=1362&hash=9D89426D13DC40DC0235EE932127BFAA",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Trampoline",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "تسديد فواتيرك عبر سداد يعطيك نقاط مكافأة!",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/about-alrajhi-bank/offers/Deals-and-discounts/Logos/360x160-03.png?h=160&iar=0&w=360&hash=AC6D6CBFC643C0AB597C20A2E536B326",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Sadad-gives-you-Mokafaa-loyalty-points-1",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "كول هان",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "تسوق الآن مع كول هان واكسب نقاط مكافأة! \r\n\r\nاستمتع بتجربة تسوق مميزة مع كول هان، واكسب 5 نقاط مكافأة مقابل كل ريال تنفقه لدى فروع كول هان.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/July2026/web/logo-07-(1).jpg?h=160&iar=0&w=360&hash=6082C37680AE6227C5A979990C845E1B",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Cole-Haan",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "جيني",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "الآن مكافأة تعطيك 4 نقاط لكل (1 ريال) لدى جيني باستخدام رقم الجوال الخاص بك والمسجل لدى برنامج مكافأة\r\n\r\nيسري العرض من 4 نوفمبر 2025 إلى 31 ديسمبر 202...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2025/Nov-2025/Jeeny/jeenyLogo.jpg?h=160&iar=0&w=380&hash=973E1B73E6253B9539BD71E83394E015",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Jeeny-4",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "ماڤي",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "تسوق الآن مع ماڤي واكسب نقاط مكافأة! \r\n\r\nاستمتع بتجربة تسوق مميزة مع ماڤي، واكسب 8 نقاط مكافأة مقابل كل ريال تنفقه لدى فروع ماڤي.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/June-2026/web/logo-02-(1).jpg?h=160&iar=0&w=360&hash=B869611B6F9951F01B148411773EBBE4",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Mavi",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "أميال فلاينق بلو",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "برنامج مكافأة يوفر لك الآن سهولة تحويل نقاط مكافأة إلى أميال فلاينق بلو (برنامج الولاء التابع للخطوط الجوية الفرنسية و الخطوط الجوية الملكية الهولندية...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/Jan2026/Flyingblue/Flyingblue.jpg?h=160&iar=0&w=380&hash=9C767462180DAEF9F43FC4E345326C00",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Flying-Blue-miles",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "نو رومينق",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "17/01/2027",
+    "description": "الآن مكافاة تعطيك 30 نقطة لكل (1 ريال) لدى نو رومينق \r\nباستخدام رقم الجوال الخاص بك والمسجل لدى برنامج مكافأة",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/Dec-2026/knowroaming/knowroaming.jpg?h=160&iar=0&w=380&hash=71497150FECABD54570BD18621EA9110",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/KnowRoaming-mokafaa-points",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "كميشيسِّما",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "تسوق الآن مع كميشيسِّما واكسب نقاط مكافأة! \r\n\r\nاستمتع بتجربة تسوق مميزة مع كميشيسِّما، واكسب 5 نقاط مكافأة مقابل كل ريال تنفقه لدى فروع كميشيسِّما.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/June-2026/web/logo-06-(1).jpg?h=160&iar=0&w=360&hash=294D5B21CBEDEC2F3BA93B9EC93477BC",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Camsicissima",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "زيميرلي",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "تسوق الآن مع زيميرلي واكسب نقاط مكافأة! \r\n\r\nاستمتع بتجربة تسوق مميزة مع زيميرلي، واكسب 8 نقاط مكافأة مقابل كل ريال تنفقه لدى فروع زيميرلي.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/August/web/logo-05-(2).jpg?h=160&iar=0&w=360&hash=58A0BAA6E48D81FCDA2B99217FB0B02D",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Zimmerli",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "سباركيز",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "الآن مكافاة تعطيك 5 نقاط لكل (1 ريال) لدى سباركيز باستخدام رقم الجوال الخاص بك والمسجل لدى برنامج مكافأة",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2025/Aug-2025/PT_SPR_BAN.png?h=917&iar=0&w=1363&hash=1190891E502FE8F752A4C4ED8F7EE58B",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Sparkys",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "ضيف الاتحاد",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "حول نقاط مكافأة إلى أميال ضيف الاتحاد وسوف تحصل على 1 ميل مقابل كل 20 نقطة مكافأة. ",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/Arajhi-Offers/Offers/2025/2025-Images/Ramadan/logo-E.jpg?h=160&iar=0&w=380&hash=2C453C5B59FA7BFE75ED12DE545C74F6",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Etihad-Guest-program",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "الفرسان",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "حول نقاط مكافأة إلى أميال الفرسان وسوف تحصل على 1 ميل مقابل كل 24 نقطة مكافأة. ",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/Jan2026/alfursan/alfursan.jpg?h=160&iar=0&w=380&hash=674195E1E41282D0881ECA5466B59BF2",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/AlFursan-Miles",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "بترومين اكسبرس",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2027",
+    "description": "الآن مكافأة تعطيك 7 نقاط لكل 1 ريال لدى فروع بترومين اكسبرس بإستخدام رقم الجوال الخاص بك والمسجل لدى برنامج مكافأة!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/May-2026/logo-01-(10).jpg?h=160&iar=0&w=360&hash=03A2454BD59D5566965880D54ADE12E2",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Petromin-Express",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "لومي",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "برنامج مكافأة يوفر لك الآن سهولة كسب نقاط مكافأة عن طريق تطبيق لومي، والاستمتاع بتجربة استثنائية لم يسبق لها مثيل.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2024/app/logo-l.jpg?h=160&iar=0&w=360&hash=C3E4F242FB373CF17623D34713DBCA3E",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Lumi-App",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "تطبيق جاهز",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "برنامج مكافأة يوفر لك الآن سهولة كسب نقاط عن طريق تطبيق جاهز، والاستمتاع بتجربة استثنائية لم يسبق لها مثيل.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2024/july/logoj.jpg?h=160&iar=0&w=360&hash=1ECC5D8B0286ADD18186EEB280230892",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/JAHEZ-App",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "نادي الإمتياز التابع للخطوط الجوية القطرية",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "برنامج مكافأة يوفر لك الآن سهولة تحويل نقاط مكافأة الى أفيوس (نادي الإمتياز التابع للخطوط الجوية القطرية)، والاستمتاع بتجربة استثنائية لم يسبق لها مثي...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2024/rehalat/logo.jpg?h=160&iar=0&w=360&hash=37D3964CAEC7444D17412A8FCDEF7AE4",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Qatar-Airways-Privilege-Club",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "تومارك",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "برنامج مكافأة يوفر لك الآن سهولة كسب نقاط عن طريق  فروع  تومارك، والاستمتاع بتجربة استثنائية لم يسبق لها مثيل.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2024/Two-Mark/Two-Mark.jpg?h=160&iar=0&w=360&hash=8793750620760EA6950D2702391BE25E",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Two-Mark",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "متاجر الشايع للساعات",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2024/aug/logoAlshayea.jpg?h=160&iar=0&w=360&hash=67537430364CEFBD6C4019B612A5CDDB",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Alshaya-Watches-store",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "يلو",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "اكتسب 10 نقاط مكافأة مقابل كل 1 ريال سعودي تنفقه على الحجوزات عبر فروع يلو لتأجير السيارات. ",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2024/nov/logo-yelo.jpg?h=160&iar=0&w=380&hash=7CE5532BB674811ED70C2F1EF681F067",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Yelo",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "أسواق المزرعة",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "الآن مكافاة تعطيك 2 نقاط لكل (1 ريال) لدى أسواق المزرعة باستخدام رقم الجوال الخاص بك والمسجل لدى برنامج مكافأة",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2024/EID/14-Aprel/farm-logo.jpg?h=160&iar=0&w=360&hash=858161D4133F79F6DE2AC113EADC28C9",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/FARM-Supermarket",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "المفتاح لتأجير السيارات",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "اكتسب 7 نقاط مكافأة مقابل كل 1 ريال سعودي تنفقه على الحجوزات عبر موقع وتطبيق وفروع المفتاح لتأجير السيارات. ",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2024/oct/327X160-Bannercar.jpg?h=160&iar=0&w=327&hash=710FC18D5D2D9766D16BDF557E50AC84",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Key-Car-rental",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "ناسمايلز",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "حول نقاط مكافأة إلى أميال ناسمايلز وسوف تحصل على 1 ميل مقابل كل 22 نقطة مكافأة. ",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2024/logo-01a.jpg?h=160&iar=0&w=380&hash=A48D0F517936C347B74B6B73623D0DA5",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Nasmiles-program",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "نون",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "برنامج مكافأة يوفر لك الآن سهولة كسب نقاط عن طريق مشترياتك من نون، والاستمتاع بتجربة استثنائية لم يسبق لها مثيل",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2024/nov/logo--noon.jpg?h=160&iar=0&w=380&hash=1EEF0CD273E1439EC6BF2B383012967B",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/noon",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "المسافر",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "يمكنك اكتساب 8 نقاط مكافأة على 1 كل ريال سعودي تنفقه على حجوزات الفنادق\r\nيمكنك اكتساب 4 نقاط مكافأة على 1 كل ريال سعودي تنفقه على حجوزات الطيران",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/about-alrajhi-bank/offers/Deals-and-discounts/2023/week/Logos-80.jpg?h=160&iar=0&w=360&hash=8BABA91D01815967189A9BA135D0E0AF",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Almosafer",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "بليمز",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "برنامج مكافأة يوفر لك الآن سهولة كسب نقاط مكافأة عن طريق تطبيق وموقع  بليمز، والاستمتاع بتجربة استثنائية لم يسبق لها مثيل.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2025/jan/Logo-bl.jpg?h=160&iar=0&w=380&hash=3146812690591CCEDA27E1E4F86C147B",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Bleems",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "شاريول للساعات",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "برنامج مكافأة يوفر لك الآن سهولة كسب نقاط عن طريق مشترياتك من شاريول للساعات، والاستمتاع بتجربة استثنائية لم يسبق لها مثيل.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2025/jan/Logo-Charriol.jpg?h=160&iar=0&w=380&hash=034FC8B86C1E687C10688236324744A4",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Charriol-for-Watches",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "زين",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2024/july/logoZain.jpg?h=160&iar=0&w=360&hash=DFCA2DDD9303FCD032FDAE80DAD35402",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Zain",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "نادي الخطوط الجوية البريطانية",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "برنامج مكافأة يوفر لك الآن سهولة تحويل نقاط مكافأة الى أفيوس (نادي الخطوط الجوية البريطانية)، والاستمتاع بتجربة استثنائية لم يسبق لها مثيل.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/Arajhi-Offers/Offers/2025/British-Airways/logo-01.jpg?h=160&iar=0&w=380&hash=95F156C174F44156E7F0AF4381ED6C1F",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/British-Airways-Club",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "برايتلنج للساعات",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": " برنامج مكافأة يوفر لك الآن سهولة كسب نقاط عن طريق مشترياتك من برايتلنج للساعات، والاستمتاع بتجربة استثنائية لم يسبق لها مثيل.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2025/jan/LogoBreitling.jpg?h=160&iar=0&w=380&hash=922F6A4AAD0366BDFB6A1A49336FDE65",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Breitling-for-Watches",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "الحصيني للساعات",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": " برنامج مكافأة يوفر لك الآن سهولة كسب نقاط عن طريق مشترياتك من الحصيني للساعات، والاستمتاع بتجربة استثنائية لم يسبق لها مثيل.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2025/jan/Logo-Alhussini-Watches.jpg?h=160&iar=0&w=380&hash=2AD35FCC5B79A1C256AFF30530439CFC",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Alhussini-for-Watches",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "ون كارد",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "برنامج مكافأة يوفر لك الآن سهولة كسب نقاط مكافأة عن طريق تطبيق وموقع ون كارد، والاستمتاع بتجربة استثنائية لم يسبق لها مثيل.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/Arajhi-Offers/Offers/2025/OneCard/360x180-38.jpg?h=180&iar=0&w=360&hash=80AAC57E3A2CA9FE010218B1508E3D33",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/OneCard",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "اوميغا للساعات",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "برنامج مكافأة يوفر لك الآن سهولة كسب نقاط عن طريق مشترياتك من فري ويل، والاستمتاع بتجربة استثنائية لم يسبق لها مثيل.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2025/jan/Logo-Omega.jpg?h=160&iar=0&w=380&hash=B4E57DDA225496FE51D45B97A8B4D0FE",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Omega-for-Watches",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "لونجين للساعات",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "برنامج مكافأة يوفر لك الآن سهولة كسب نقاط عن طريق مشترياتك من لونجين للساعات، والاستمتاع بتجربة استثنائية لم يسبق لها مثيل.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2025/jan/Logo-Longines.jpg?h=160&iar=0&w=380&hash=C42EE5EC9B074BE9E6568C468AB8F802",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Longines-for-Watches",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "سعد الدين",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "اكسب 9 نقطة مقابل كل 1 ريال تصرفه في فروع حلويات سعد الدين \r\n\r\nيسري العرض حتى 31 ديسمبر 2026",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/Arajhi-Offers/Offers/2025/2025-Images/logo-1.jpg?h=160&iar=0&w=380&hash=014C26512E43580189AB7653B6949442",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/SAADEDDIN-mokafaa",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "تطبيق سويتر",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "الآن مكافاة تعطيك 6 نقاط لكل 1 ريال لدى تطبيق سويتر باستخدام رقم الجوال الخاص بك والمسجل لدى برنامج مكافأة!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2025/E-Com-Logos/L-24.jpg?h=160&iar=0&w=380&hash=7C45684E0E94758695E72807B15B6BB0",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Sweater-6",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "دليل",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "برنامج مكافأة يوفر لك الآن سهولة كسب نقاط مكافأة عن طريق تطبيق وموقع دليل، والاستمتاع بتجربة استثنائية لم يسبق لها مثيل.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/August-2026/Daleel/logo-01d.jpg?h=160&iar=0&w=380&hash=FB86D61712DCE98A0C42CF85B07C94E6",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Daleel",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "كيدز",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "برنامج مكافأة يوفر لك الآن سهولة كسب نقاط مكافأة عن طريق تطبيق كيدز، والاستمتاع بتجربة استثنائية لم يسبق لها مثيل.\r\n",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2024/MAY/logo02-1qizd.jpg?h=160&iar=0&w=360&hash=FCA44C731B1D3298587E85D7024545AE",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/qidz",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "متاجر الصنات للحقائب",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "الآن مكافاة تعطيك 8 نقاط لكل (1 ريال) لدى متاجر الصنات للحقائب بإستخدام رقم الجوال الخاص بك والمسجل لدى برنامج مكافأة.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2024/Almosafer/logo-mo.jpg?h=160&iar=0&w=360&hash=D1A1539967276C73DCE139FAB0538DC0",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Al-Sannat-for-luggage",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "أيوا",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "الآن مكافاة تعطيك 6 نقاط لكل (1 ريال) لدى أيوا باستخدام رقم الجوال الخاص بك والمسجل لدى برنامج مكافأة",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2024/eyewa-offer/EYEWA.jpg?h=160&iar=0&w=360&hash=27848D8267E434C185D787958980EEB3",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Eyewa-mokafaa",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "يو جت اجفت",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "برنامج مكافأة يوفر لك الآن سهولة كسب نقاط مكافأة عن طريق تطبيق وموقع  يو جت اجفت، والاستمتاع بتجربة استثنائية لم يسبق لها مثيل.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2024/oct/logo-10YouGotaGift.jpg?h=160&iar=0&w=380&hash=64E0BEE088A7882E444CCAF5FA7CA858",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/YouGotaGift",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "فري ويل",
+    "discount": "",
+    "category": "مكافأة",
+    "expiry": "30/12/2026",
+    "description": "برنامج مكافأة يوفر لك الآن سهولة كسب نقاط عن طريق مشترياتك من فري ويل، والاستمتاع بتجربة استثنائية لم يسبق لها مثيل.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2025/jan/Logo-Freywille.jpg?h=160&iar=0&w=380&hash=5A24D813EA810C1387FC4058E3E222C5",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Mokafaa/Freywille",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "هيم سبا",
+    "discount": "30%",
+    "category": "الصحة",
+    "expiry": "19/05/2027",
+    "description": "استمتع بخصم 30%  لدى هيم سبا  \r\n مع بطاقات مصرف الراجحي.\r\n\r\n\r\nيسري العرض من 10 يونيو 2026 الى 20 مايو 2027 \r\n",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/Feb-2026/HimSpa/HimSpa.jpg?h=160&iar=0&w=380&hash=9641DE98666968A6B4295D39FC16FD55",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Health-and-Wellness/Him-Spa",
+    "promo": "Raj30",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "حكيم عيون",
+    "discount": "20%",
+    "category": "الصحة",
+    "expiry": "14/04/2028",
+    "description": "استمتع بخصم حتى 20% لدى حكيم عيون\r\n مع بطاقات مصرف الراجحي.\r\n\r\nيسري العرض من 15ابريل 2026 الى 15 ابريل 2028 ",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/May-2026/hakeem-oyoun/Hakeem.jpg?h=160&iar=0&w=380&hash=015AE42ED8E48B0AEE65E04D0B42DCD5",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Health-and-Wellness/Hakeem-Oyoun",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
   },
   {
     "store": "دراي بار",
@@ -93,7 +837,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Fashion-and-Cosmetics/Drybar",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:24"
+    "_updated": "2026-12-29 09:10"
   },
   {
     "store": "1Pass",
@@ -105,7 +849,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Fashion-and-Cosmetics/1Pass",
     "promo": "ARB",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:24"
+    "_updated": "2026-12-29 09:10"
   },
   {
     "store": "ذا سبا / نيل شوب",
@@ -117,7 +861,55 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Fashion-and-Cosmetics/The-Spa-ans-Nail-Shop",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:24"
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "برينتمبس هوسمان",
+    "discount": "16%",
+    "category": "الازياء والتجميل",
+    "expiry": "30/12/2027",
+    "description": "مع بطاقات مصرف الراجحي الائتمانية ومسبقة الدفع\r\nاستمتع بتجربة دخول فاخرة في برينتمبس هوسمان\r\n\r\n-استقبال شخصي في صالاتنا الخاصة بالطابق الرابع من قسم ا...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/about-alrajhi-bank/Media-Center/ARB-X-Visa.jpg?h=1055&iar=0&w=2111&hash=DEB9BE50EEFEBB363DB0933D65955C9F",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Fashion-and-Cosmetics/Printemps-Haussmann",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "ان بار",
+    "discount": "20%",
+    "category": "الازياء والتجميل",
+    "expiry": "10/02/2027",
+    "description": "استمتع بخصم 20% لدى ان بار \r\n مع بطاقات مصرف الراجحي.\r\n\r\nيسري العرض من 11 فبراير 2026 الى 11 فبراير 2027",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/Feb-2026/N-BAR/N-BAR.jpg?h=160&iar=0&w=380&hash=28F400C241A8DDBAA1B4F1A1BDEDAF72",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Fashion-and-Cosmetics/N-Bar",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "كيراستاس",
+    "discount": "15%",
+    "category": "الازياء والتجميل",
+    "expiry": "30/12/2026",
+    "description": "استمتع بخصم 15% على جميع الخدمات لدى كيراستاس للعناية بالشعر وفروة الرأس\r\n مع بطاقات مصرف الراجحي.\r\n\r\nيسري العرض من 15 جولاي الى 31 ديسمبر \r\n",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/August-2026/Kerastase/Kerastase.jpg?h=160&iar=0&w=380&hash=15A2054D4FCEA4B3762B21534014E048",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Fashion-and-Cosmetics/Kerastase",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
+  },
+  {
+    "store": "FARFETCH",
+    "discount": "",
+    "category": "الازياء والتجميل",
+    "expiry": "30/12/2026",
+    "description": "استمتع بخصم يصل إلى 500 عند الشراء بقيمة 3,500  ريال أو أكثر لدى  FARFETCH مع بطاقاتنا\r\n\r\n-خصم 50  ريال سعودي عند الشراء بقيمة 1,000 ريال سعودي أو أكث...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/Feb-2026/farfetch/farfetch.jpg?h=160&iar=0&w=380&hash=978968904B4EE2699370CD9916D8DC67",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Fashion-and-Cosmetics/farfetch",
+    "promo": "26MEVISA",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:10"
   },
   {
     "store": "Artisrty",
@@ -129,7 +921,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Furniture-and-Home-Appliances/Artistry",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "A2S",
@@ -141,7 +933,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Furniture-and-Home-Appliances/A2S",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "Sazar",
@@ -153,7 +945,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Furniture-and-Home-Appliances/Sazar",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "أجزاء للصناعة",
@@ -165,7 +957,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Furniture-and-Home-Appliances/Ajzaa",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "قصر السرايا",
@@ -177,7 +969,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Furniture-and-Home-Appliances/Qasser-Al-Saraya",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "غرينتاهب",
@@ -189,7 +981,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/GrintaHub",
     "promo": "ARB",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "OneVasco",
@@ -201,7 +993,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/Vasco-Standard-Visa-Concierge",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "انتركونتيننتال",
@@ -213,7 +1005,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/Al-Ahsa-InterContinental",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "فندق المناخة روتانا المدينة",
@@ -225,19 +1017,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/Al-Manakha-Rotana-Al-Madinah",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
-  },
-  {
-    "store": "المطار",
-    "discount": "10%",
-    "category": "السفر والترفيه",
-    "expiry": "30/12/2026",
-    "description": "استمتع بخصم حتى 10% لدى تطبيق المطار\r\n مع بطاقات مصرف الراجحي.\r\n\r\nيسري العرض من 1 مايو إلى 31 ديسمبر 2026 ",
-    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2025/Dec-2025/almatar/almatar.jpg?h=160&iar=0&w=380&hash=7E8D6256EF713E010BF441E8C211FE8D",
-    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/almatar",
-    "promo": "",
-    "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "فندق كريستال أماكن",
@@ -249,7 +1029,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/Cristal-Amaken-Hotel",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "كراون بلازا الرياض التخصصي",
@@ -261,7 +1041,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/Crowne-Plaza-Riyadh",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "دارينت",
@@ -273,7 +1053,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/Darent",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "تجربة برج إيفل المثالية في باريس",
@@ -285,7 +1065,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/Eiffel-tower-experience",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "إيسبوت",
@@ -297,7 +1077,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/Espot",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "GigSky",
@@ -309,7 +1089,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/GigSky",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "Grab Transport",
@@ -321,7 +1101,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/Grab-Transport",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "منتجع رويال لازور",
@@ -333,7 +1113,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/LAZURE",
     "promo": "ARB26",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "فندق مداريم الرياض",
@@ -345,7 +1125,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/Madareem-Hotel",
     "promo": "ARB15",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "MakeMyTrip",
@@ -357,7 +1137,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/MakeMyTrip",
     "promo": "ARBMT",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "بطاقة Marriott Bonvoy الائتمانية",
@@ -369,7 +1149,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/Marriott-Bonvoy-Offer",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "تخط طوابير الانتظار في متحف اللوفر باريس",
@@ -381,7 +1161,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/Musee-du-Louvre",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "متحف المستقبل",
@@ -393,7 +1173,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/Museum-of-the-Future",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "موفي سينما",
@@ -405,7 +1185,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/Muvi-CINEMAS",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "My Town",
@@ -417,7 +1197,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/My-Town",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "الخطوط الجوية القطرية",
@@ -429,7 +1209,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/Qatar-Airways",
     "promo": "ARG15",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "سفوري و فابي لاند",
@@ -441,7 +1221,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/Saffori-and-Faby-Land",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "مدينة الثلج",
@@ -453,7 +1233,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/Snow-City",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "فوكس سينما",
@@ -465,7 +1245,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/VOX-CINEMAS1",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "في أر",
@@ -477,7 +1257,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/VR",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "اكستريم كارتنج",
@@ -489,7 +1269,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/Xtream-Karting",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "اكستريم بولينج",
@@ -501,7 +1281,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/Xtreme-Bowling",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "اكستريم جمب",
@@ -513,7 +1293,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/Xtreme-Jump",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "اكستريم زون",
@@ -525,7 +1305,79 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Travel-and-Entertainment/Xtreme-zone",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
+  },
+  {
+    "store": "ستايلي",
+    "discount": "30%",
+    "category": "خدمة السيارات",
+    "expiry": "30/12/2026",
+    "description": "استمتع بخصم 30% لدى ستايلي  \r\n مع بطاقات مصرف الراجحي.\r\n\r\nيسري العرض حتى 31 ديسمبر 2026",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2025/Stily-Logo.jpg?h=160&iar=0&w=380&hash=11D9DBD1455DEAAAD63AAC19ACCC3148",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Car-Services/Stily",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:11"
+  },
+  {
+    "store": "الفلاح لتأجير السيارات",
+    "discount": "50%",
+    "category": "خدمة السيارات",
+    "expiry": "30/12/2026",
+    "description": "استمتع بخصم حتى 50% لدى الفلاح لتأجير السيارات \r\n مع بطاقات مصرف الراجحي.\r\n\r\nيسري العرض من 18 ابريل إلى 31 ديسمبر 2026 ",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/April-2026/Alfalah/logo-01-(4).jpg?h=160&iar=0&w=380&hash=892BB958DDD46FB558983D936EA0832B",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Car-Services/Alfalah",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:11"
+  },
+  {
+    "store": "سن جارد",
+    "discount": "50%",
+    "category": "خدمة السيارات",
+    "expiry": "10/04/2027",
+    "description": "استمتع بخصم 50% لدى سن جارد\r\n مع بطاقات مصرف الراجحي.\r\n\r\nيسري العرض من 20 ابريل 2026 حتى 11 ابريل 2027 ",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/Arajhi-Offers/Offers/2024/Sun-Gard/Logo-3-96.jpg?h=160&iar=0&w=380&hash=275C04F0AAD138CA104D3C591D904FA5",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Car-Services/Sun-Gard",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:11"
+  },
+  {
+    "store": "هيكسا باور الفلاح",
+    "discount": "",
+    "category": "خدمة السيارات",
+    "expiry": "31/03/2027",
+    "description": "احصل على خصم % 55 لدى هيكسا باور فرع الفلاح\r\n مع بطاقات مصرف الراجحي.\r\n\r\nيسري العرض من 4 يونيو 2026 حتى 1 ابريل 2027\r\n",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/June-2026/hexa.jpg?h=160&iar=0&w=360&hash=F26ED4836C53A65705ACBC635BFE0158",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Car-Services/Hexa-Power-Alfalah",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:11"
+  },
+  {
+    "store": "زيوكس",
+    "discount": "40%",
+    "category": "خدمة السيارات",
+    "expiry": "30/12/2026",
+    "description": "استمتع بخصم 40% لدى زيوكس\r\n مع بطاقات مصرف الراجحي.\r\n\r\nيسري العرض من 01 يناير حتى 31  ديسمبر 2026  ",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/Jan2026/xeoex/xeoex.jpg?h=160&iar=0&w=380&hash=DB1E289D81188289D697A0677581EA8E",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Car-Services/Xeoex",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:11"
+  },
+  {
+    "store": "ديتاليواوتو",
+    "discount": "20%",
+    "category": "خدمة السيارات",
+    "expiry": "11/02/2027",
+    "description": "استمتع بخصم حتى 20% لدى ديتاليواوتو\r\n مع بطاقات مصرف الراجحي.\r\n\r\nيسري العرض من 12 فبراير 2026 حتى 12 فبراير 2027 ",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/March-2026/dettaglioAuto/dettaglioAuto.jpg?h=160&iar=0&w=380&hash=DB818EE25FD753DBA14FF67BEFA64592",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Car-Services/dettaglioAuto",
+    "promo": "ARB",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "حول دولياً لمصر",
@@ -537,7 +1389,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Tahweel/Egypt",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "ترانسفاست",
@@ -549,7 +1401,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Tahweel/Transfast",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "حول دولياً للهند",
@@ -561,7 +1413,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Tahweel/India",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "حوالتك الدولية بدون رسوم",
@@ -573,7 +1425,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Tahweel/International-transfers-with-zero-fees",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "حوّل إلى باكستان واربح",
@@ -585,7 +1437,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Tahweel/Pakistan-Banks",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "حول واربح مع عجلة تحويل",
@@ -597,7 +1449,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Tahweel/tahweel-wheel",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "حوالتك تجيبلك جوائز كبرى!",
@@ -609,7 +1461,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Tahweel/Grand-Prizes",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:25"
+    "_updated": "2026-12-29 09:11"
   },
   {
     "store": "مجموعة الفطيم",
@@ -621,7 +1473,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Finance-offers/BYD",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:26"
+    "_updated": "2026-12-29 09:12"
   },
   {
     "store": "شركة توزيع وتسويق السيارات المحدودة",
@@ -633,7 +1485,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Finance-offers/HAVAL",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:26"
+    "_updated": "2026-12-29 09:12"
   },
   {
     "store": "التوكيلات العالمية للسيارات",
@@ -645,7 +1497,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Finance-offers/Al-Tawkilat-Chevrolet",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:26"
+    "_updated": "2026-12-29 09:12"
   },
   {
     "store": "ريمار",
@@ -657,7 +1509,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Finance-offers/Raymar",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:26"
+    "_updated": "2026-12-29 09:12"
   },
   {
     "store": "شراء المديونية",
@@ -669,7 +1521,19 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Finance-offers/Buyout",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:26"
+    "_updated": "2026-12-29 09:12"
+  },
+  {
+    "store": "الديار العربية",
+    "discount": "",
+    "category": "عروض التمويل",
+    "expiry": "28/01/2027",
+    "description": "مع الديار العربية، يمكنك شراء وحدتك السكنية من خلال البيع على الخارطة ، وهو أحد حلول التمويل التي يقدمها البنك. هذا الخيار متاح لكل من المستفيدين من ب...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/Oct-2026/Arabian-Dyar/Logos-1-(1).jpg?h=161&iar=0&w=381&hash=EB9D2F0451B55019EFBFA4919E9B0F60",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Finance-offers/Arabian-Dyar",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:12"
   },
   {
     "store": "مسمار",
@@ -681,7 +1545,55 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Finance-offers/MisMar",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:26"
+    "_updated": "2026-12-29 09:12"
+  },
+  {
+    "store": "الجادة الأولى",
+    "discount": "",
+    "category": "عروض التمويل",
+    "expiry": "30/12/2026",
+    "description": "مع الجادة الأولى لتطوير العقاري، يمكنك شراء وحدتك السكنية من خلال منتج وحدة جاهزة، وهو أحد حلول التمويل التي يقدمها البنك. هذا الخيار متاح لكل من المس...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/Dec-2026/First-AVENUE/First-AVENUE.jpg?h=160&iar=0&w=360&hash=774EF9C46E453CE1346B1FF581BBBDB6",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Finance-offers/First-AVENUE",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:12"
+  },
+  {
+    "store": "محمد الحبيب",
+    "discount": "",
+    "category": "عروض التمويل",
+    "expiry": "30/12/2026",
+    "description": "مع الحبيب، يمكنك شراء وحدتك السكنية من خلال البيع على الخارطة، وهو أحد حلول التمويل التي يقدمها البنك. هذا الخيار متاح لكل من المستفيدين من برامج الدع...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/July2026/kaheel/Logo-(3).jpg?h=160&iar=0&w=380&hash=54E407DE316160AA699B9C79223FE3A4",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Finance-offers/Mohammed-Al-Habeeb",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:12"
+  },
+  {
+    "store": "عبداللطيف جميل 50/50",
+    "discount": "50%",
+    "category": "عروض التمويل",
+    "expiry": "30/12/2026",
+    "description": "أفضل العروض عبد الطيف جميل 50/50 على 3 سنوات على سيارات  (لاند كروزر) 2026 \r\n\r\nتأجير السيارات بتحويل الراتب \r\n-دفعة أولى 50% \r\n-رسوم إدارية 0.50% \r\n-ا...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/Nov-2026/LOGO-(3).jpg?h=160&iar=0&w=380&hash=79A3034A3769FAA206ADD28BB2A057AD",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Finance-offers/Abdulatif-jamel-Land-Cruiser-50",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:12"
+  },
+  {
+    "store": "شركة عبد الله هاشم المحدودة",
+    "discount": "0%",
+    "category": "عروض التمويل",
+    "expiry": "30/12/2026",
+    "description": "عرض مصرف الراجحي على التمويل التأجيري لسيارات شركة عبد الله هاشم المحدودة – هوندا (2025 ZR-V)\r\n\r\nتأجير السيارات بتحويل الراتب \r\n-دفعة أولى0% \r\n-رسوم إ...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/July2026/Autolease_Logos-26-copy-4.png?h=161&iar=0&w=381&hash=C24D467E3264B02A4F4B69888E8B4DB5",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Finance-offers/Abdullah-Hashim",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:12"
   },
   {
     "store": "٣ أضعاف نقاط مكافأة حصرياً مع بطاقة بلاك!",
@@ -693,7 +1605,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Others/International-Purchases-BlackCard",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:26"
+    "_updated": "2026-12-29 09:12"
   },
   {
     "store": "استرداد نقدي عند استخدام بطاقة بلاك",
@@ -705,7 +1617,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Others/International-Purchases-BLACK",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:26"
+    "_updated": "2026-12-29 09:12"
   },
   {
     "store": "حوّل راتبك إلى مصرف الراجحي",
@@ -717,7 +1629,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Others/Salary-Transfer",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:26"
+    "_updated": "2026-12-29 09:12"
   },
   {
     "store": "أموال",
@@ -729,7 +1641,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Others/AMWAL",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:26"
+    "_updated": "2026-12-29 09:12"
   },
   {
     "store": "استرداد نقدي عند التسوق عبر الإنترنت",
@@ -741,7 +1653,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Others/International-Purchases-cashback",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:26"
+    "_updated": "2026-12-29 09:12"
   },
   {
     "store": "سكيل كورت اكاديمي",
@@ -753,7 +1665,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Others/Skill-Court-Academy",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:26"
+    "_updated": "2026-12-29 09:12"
   },
   {
     "store": "دوري أبطال اسيا للنخبة",
@@ -765,7 +1677,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Others/AFC-Champions-Leagues",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:26"
+    "_updated": "2026-12-29 09:12"
   },
   {
     "store": "تساهيل",
@@ -777,7 +1689,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Others/Tasaheal-travel-expenses",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:26"
+    "_updated": "2026-12-29 09:12"
   },
   {
     "store": "كليات الخليج",
@@ -789,7 +1701,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Others/Gulf-edu",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:26"
+    "_updated": "2026-12-29 09:12"
   },
   {
     "store": "استرداد نقدي على اشتراك برامج الذكاء الاصطناعي",
@@ -801,7 +1713,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Others/AI-Subscription",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:26"
+    "_updated": "2026-12-29 09:12"
   },
   {
     "store": "فلوروز",
@@ -813,7 +1725,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Others/Florose",
     "promo": "ARB",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:26"
+    "_updated": "2026-12-29 09:12"
   },
   {
     "store": "استرداد نقدي على الرسوم الدراسية",
@@ -825,7 +1737,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Others/Education-Payment",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:26"
+    "_updated": "2026-12-29 09:12"
   },
   {
     "store": "Uber One",
@@ -837,7 +1749,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Others/Uber-One",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:26"
+    "_updated": "2026-12-29 09:12"
   },
   {
     "store": "اربح جوائز مع أجهزة الصراف الآلي لمصرف الراجحي",
@@ -849,7 +1761,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Others/Win-prizes-with-alrajhi-bank-ATMs",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:26"
+    "_updated": "2026-12-29 09:12"
   },
   {
     "store": "كاش باك بطاقة لايت",
@@ -861,31 +1773,7 @@
     "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Others/Lite-Card-Cashback",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:26"
-  },
-  {
-    "store": "ستايلي",
-    "discount": "30%",
-    "category": "ARBRevamp",
-    "expiry": "30/12/2026",
-    "description": "استمتع بخصم 30% لدى ستايلي  \r\n مع بطاقات مصرف الراجحي.\r\n\r\nيسري العرض حتى 31 ديسمبر 2026",
-    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2025/Stily-Logo.jpg?h=160&iar=0&w=380&hash=11D9DBD1455DEAAAD63AAC19ACCC3148",
-    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Car-Services/Stily",
-    "promo": "",
-    "_bank": "rajhi",
-    "_updated": "2026-12-28 09:27"
-  },
-  {
-    "store": "الفلاح لتأجير السيارات",
-    "discount": "50%",
-    "category": "ARBRevamp",
-    "expiry": "30/12/2026",
-    "description": "استمتع بخصم حتى 50% لدى الفلاح لتأجير السيارات \r\n مع بطاقات مصرف الراجحي.\r\n\r\nيسري العرض من 18 ابريل إلى 31 ديسمبر 2026 ",
-    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/April-2026/Alfalah/logo-01-(4).jpg?h=160&iar=0&w=380&hash=892BB958DDD46FB558983D936EA0832B",
-    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Car-Services/Alfalah",
-    "promo": "",
-    "_bank": "rajhi",
-    "_updated": "2026-12-28 09:27"
+    "_updated": "2026-12-29 09:12"
   },
   {
     "store": "باقات الأعمال للعملاء الحاليين",
@@ -897,7 +1785,7 @@
     "link": "https://www.alrajhibank.com.sa/Business/Offers/Campaigns/SME-existing",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:27"
+    "_updated": "2026-12-29 09:18"
   },
   {
     "store": "Viator",
@@ -909,18 +1797,726 @@
     "link": "https://www.alrajhibank.com.sa/Business/Offers/Card-Offers/Viator",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:27"
+    "_updated": "2026-12-29 09:18"
   },
   {
-    "store": "سن جارد",
-    "discount": "50%",
+    "store": "Paris je t’aime",
+    "discount": "",
     "category": "ARBRevamp",
-    "expiry": "10/04/2027",
-    "description": "استمتع بخصم 50% لدى سن جارد\r\n مع بطاقات مصرف الراجحي.\r\n\r\nيسري العرض من 20 ابريل 2026 حتى 11 ابريل 2027 ",
-    "img": "https://www.alrajhibank.com.sa/-/media/Project/Arajhi-Offers/Offers/2024/Sun-Gard/Logo-3-96.jpg?h=160&iar=0&w=380&hash=275C04F0AAD138CA104D3C591D904FA5",
-    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Car-Services/Sun-Gard",
+    "expiry": "30/12/2026",
+    "description": "استمتع بعروض وخصومات حصرية مع Paris je t’aime",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Offers/2026/Aug-2026/visa-summer/PJTM-logo1-1-201.jpg?h=160&iar=0&w=380&hash=711E0F2026F6B7770FF890A265569C4D",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Card-Offers/Paris-je-taime",
     "promo": "",
     "_bank": "rajhi",
-    "_updated": "2026-12-28 09:27"
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "بودل",
+    "discount": "15%",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "خصم 15% مع بطاقات مصرف الراجحي أعمال عند حجز الإقامة عبر تطبيق مجموعة بودل للضيافة.",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/BNPL/Batch-4/Logo-4.jpg?h=160&iar=0&w=380&hash=D0769B81959F8C2D987A902CB1BD04F7",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Travel-and-Hospitality/Boudl",
+    "promo": "ARB15",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Madame Tussauds London",
+    "discount": "15%",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "التقي بالمشاهير، عِش تجربة فخمة، ووفّر حتى 15% على تذاكر Madame Tussauds London",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Offers/2026/Aug-2026/visa-summer/logo-04-(1).jpg?h=160&iar=0&w=380&hash=D31D358616B18FF03C80664D6CD15E7D",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Card-Offers/Madame-Tussauds-London",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "بيستر فيليج",
+    "discount": "10%",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "خصم 10% ومزايا تسوّق حصرية في بيستر فيليج",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Offers/2026/Aug-2026/visa-summer/logo-02-(1).jpg?h=160&iar=0&w=380&hash=D3E99BC43F3749CEE42791D5D5F9F374",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Card-Offers/Bicester-Village",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "الضمانات الابتدائية",
+    "discount": "50%",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "تعهد يصدره البنك لصالح جهة معينة (عادةً الجهة الطالبة للمناقصة أو المشروع) بناءً على طلب العميل ، يضمن فيه البنك التزام العميل بدخول المناقصة وتنفيذ ا...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Bid-bond-Ar.jpg?h=960&iar=0&w=1920&hash=E0A2FB33BBDA65347EE5269974CFCEBA",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Campaigns/Bid-bond",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Lego Land",
+    "discount": "15%",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "وفّر حتى 15% في LEGOLAND® Windsor Resort",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Offers/2026/Aug-2026/visa-summer/logo-01-2-(1).jpg?h=160&iar=0&w=380&hash=168802A818ABF3D24766C6500EB1861B",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Card-Offers/Lego-Land",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Love theatre",
+    "discount": "10%",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "وفّر 10% على عروض West End عند الدفع ببطاقة Visa",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Offers/2026/Aug-2026/visa-summer/logo-03-(1).jpg?h=160&iar=0&w=380&hash=A14A00343468E5080DF4E78036CE88A4",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Card-Offers/Love-theatre",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "London eye",
+    "discount": "15%",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احجز تذكرتك لأشهر معالم لندن بسعر خاص، مع خصم يصل إلى 15%",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Offers/2026/Aug-2026/visa-summer/logo-06-(1).jpg?h=160&iar=0&w=380&hash=405B469378612D81C2B60944EA2E562B",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Card-Offers/London-eye",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "انترناشونال هاوس",
+    "discount": "30%",
+    "category": "ARBRevamp",
+    "expiry": "13/06/2027",
+    "description": "استمتع بخصم يصل الى 30% لدى  انترناشونال هاوس \r\n مع بطاقات مصرف الراجحي.\r\n\r\nيسري العرض  من 14 يونيو 2026  الى  14 يونيو 2027",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Personal/Offers/2026/July2026/web/logo-01-(30).jpg?h=160&iar=0&w=380&hash=75BE16974357A8A0DDBB204F2C7F1767",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Back-To-School/International-House",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Expedia",
+    "discount": "20%",
+    "category": "ARBRevamp",
+    "expiry": "14/03/2027",
+    "description": "خطط لرحلتك القادمة واستمتع بخصم 20% على فنادق مختارة عبر Expedia.sa عند الحجز والدفع باستخدام بطاقات مصرف الراجحي أعمال.\r\n\r\nخصم 20% على فنادق مختارة.\r...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Offers/2026/Dec-2026/Expedia.jpg?h=160&iar=0&w=380&hash=203414D2D2B3ED4356F69FCD7677DDC2",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Expedia",
+    "promo": "ARB20",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "بطاقة الأعمال مسبقة الدفع",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "تمكن بطاقات الراجحي مسبقة الدفع المؤسسات من تبسيط النفقات وإدارة إنفاق الموظفين وتحسين ميزانيات المشاريع. \r\nتوفر هذه البطاقة مسبقة الدفع المرونة والأم...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Offers/2026/Sep-2026/Website-Banner-AR.png?h=961&iar=0&w=1921&hash=47BF382F3B850083E1BF75746E1C9E98",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Campaigns/Business-Prepaid-Card",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "British Council",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 10٪ على الدورات الإنجليزية عبر الإنترنت في المجلس البريطاني، \r\nباستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/British-Council.png?h=49&iar=0&w=168&hash=C4D0AE1583D3F8F85D466CCC97928847",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/British-Council",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Trello by Holograph",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 15٪ على فواتير Trello Cloud الشهرية أو السنوية، بالإضافة إلى تدريب مجاني، \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-13-100-1.jpg?h=160&iar=0&w=361&hash=9404B14876341CCA610856E7BFA8BF23",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Trello-by-Holograph",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "GetYourGuide",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 9٪ على تجارب السفر في GetYourGuide \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-15-100-1.jpg?h=160&iar=0&w=361&hash=09F7F6437786EFD9724E40B4605509FC",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/GetYourGuide",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Google Ads by Quick Digital",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 20٪ على رسوم إدارة إعلانات Google (حتى 1000 دولار أمريكي) \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-16-100.jpg?h=161&iar=0&w=361&hash=EA2ABA710EF65D04F81AAC2DA9C66E00",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Google-Ads-by-Quick-Digital",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "ProfitBooks",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 30٪ على خطة ProfitBooks SMB \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-1_1-100.jpg?h=161&iar=0&w=361&hash=5B767804CB915464E9BBE32C32ADBB9C",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/ProfitBooks",
+    "promo": "PBVISACEMEA30",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "X Ads by Quick Digital",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 20٪ على رسوم إدارة X Ads (حتى 800 دولار أمريكي) \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/X-Ads.png?h=36&iar=0&w=114&hash=6BDD18C6553FA315A124ACBE95CA3F3C",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/X-Ads-by-Quick-Digital",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "الفرص",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 60٪ على العضويات السنوية في Opportunity Network \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-10_1-100.jpg?h=161&iar=0&w=361&hash=E6897F89C3CA733052FE157B74F92DD9",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Opportunity-Network",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Microsoft Azure by Holograph",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 5٪ على Microsoft Azure \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-7_1-100.jpg?h=161&iar=0&w=361&hash=CE0498F1BFD264A86F59E9D8426FCCFA",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Microsoft-Azure-by-Holograph",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "SiteLock",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 5٪ على خدمات أمان موقع SiteLock \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-14-100-2.jpg?h=161&iar=0&w=361&hash=9666F59B829752D68C24444B1CA16968",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/SiteLock",
+    "promo": "PVSL5",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "SocialPilot",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 25٪ على جميع الخطط السنوية في SocialPilot \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-5-100-2.jpg?h=161&iar=0&w=361&hash=934573BA760D5ED579307C5B6FDA8560",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/SocialPilot",
+    "promo": "VISACEMEA25",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Sanebox",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على رصيد بقيمة 25 دولار على أي اشتراك في SaneBox \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-6_1-100.jpg?h=161&iar=0&w=361&hash=8E04E62F43900FAE2D5740139C177A31",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Sanebox",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Sprinto",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 15٪ بالإضافة إلى رسوم تنفيذ مخفضة ودعم مستشار مخصص في Sprinto \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-13-100.jpg?h=161&iar=0&w=361&hash=ECE32287CF51EAAABD84C4CAC2186F1E",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Sprinto",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Network Solutions",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 30٪ على خطة بناء موقع جديدة سنوية في Network Solutions \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-4_1-100.jpg?h=161&iar=0&w=361&hash=B1F22DD89491794452C7AC62E6AFD81A",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Network-Solutions",
+    "promo": "NEW30",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "pdfFiller",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 10٪ على خطة pdfFiller السنوية \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-3-100-2.jpg?h=161&iar=0&w=361&hash=07583D087E118274131EE6F4C592FE97",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/pdfFiller",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "بوت سبيس",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 50٪ على جميع الخطط إلى الأبد والوصول المجاني إلى واجهات برمجة تطبيقات WhatsApp Business \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الرا...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-12-100.jpg?h=160&iar=0&w=361&hash=63A32A5D554F837FB711CDACE5DA9E2B",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/BotSpace",
+    "promo": "VISACEMEA50",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "ريجوس",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 10٪ على خدمات Regus بالإضافة إلى وصول مجاني ليوم واحد إلى أي مساحة Regus \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-6-100.jpg?h=161&iar=0&w=361&hash=5C95C6C6225F280ACBE918A00CDFEC94",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Regus",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "EngageBay",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 30٪ على أي خطة من EngageBay \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-14-100-1.jpg?h=160&iar=0&w=361&hash=D2CFEF079F7F3B7F10FD3BB0188196EB",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/EngageBay",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "SignNow",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 20٪ على الخطط السنوية لـ SignNow \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-10-100-2.jpg?h=161&iar=0&w=361&hash=EFE5FA4D4E6600E808575540F226CC1F",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/SignNow",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "CodeGuard",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 5٪ على خدمات النسخ الاحتياطي للموقع في CodeGuard \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-19-100.jpg?h=161&iar=0&w=361&hash=985F4706C1A85EA899482D6DBDF6125C",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/CodeGuard",
+    "promo": "PVCG5",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "فياتور",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 8٪ على تجارب السفر في Viator \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-4-100.jpg?h=161&iar=0&w=361&hash=EB65C744259D3C91F9B41B6B0C460A74",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Viator",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Crazy Domains",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 12٪ على كامل موقع Crazy Domains \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-11-100.jpg?h=160&iar=0&w=361&hash=C984473830EA43E3044FAD6DE87997DC",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Crazy-Domains",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "إكسوتيل",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 25٪ على استئجار البرمجيات بالإضافة إلى شهر إضافي مجاني من الاستخدام في Exotel \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-2-100.jpg?h=161&iar=0&w=361&hash=0A91F39C0DA0339A76DE6FA5BBCE9F9B",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Exotel",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Cflow",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 20٪ على خطط أتمتة سير العمل في Cflow (خصم 10٪ على خطة Happy، خصم 15٪ على خطة Joy، خصم 20٪ على خطة Bliss) \r\nعندما تدفع باستخدام بطاقات الأ...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-18-100.jpg?h=161&iar=0&w=361&hash=DE6C29A8A83076A71FFDCAC00CD4258D",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Cflow",
+    "promo": "CFLOW20VISA /CFLOW15VISA / CFLOW10VISA ",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Spaces",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 10٪ على خدمات Spaces بالإضافة إلى وصول مجاني ليوم واحد إلى أي موقع من مواقع Spaces \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-3_2-100.jpg?h=161&iar=0&w=361&hash=D9884A5DDF96AAB68251397411E048D6",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Spaces",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Mailchimp by Refresh Ideas",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على رصيد يصل إلى 300 دولار أمريكي لإعداد حملات البريد الإلكتروني على Mailchimp \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-9_1-100.jpg?h=161&iar=0&w=361&hash=048DCEDBD7BD62038382B185C932C123",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Mailchimp-by-Refresh-Ideas",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Noraya Furniture",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 5٪* على الأثاث المكتبي من Noraya Furniture \r\nباستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-7-100.jpg?h=161&iar=0&w=361&hash=BC98E4747072AD404771CFD22232290C",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Noraya-Furniture",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Meta Ads by Quick Digital",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 20٪ على رسوم إدارة إعلانات Meta (حتى 1200 دولار أمريكي) \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-10-100.jpg?h=161&iar=0&w=361&hash=1C7E0519AE21351DCF188267CD514076",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Meta-Ads-by-Quick-Digital",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Infobip",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على رصيد إضافي 10٪ على أول شحن لك في Infobip \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-14-100.jpg?h=161&iar=0&w=361&hash=215AD69C8020802A40E7DEAC537A6A12",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Infobip",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "AirHelp",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 10٪* على AirHelp والعضويات \r\nباستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-2-100-1.jpg?h=161&iar=0&w=361&hash=69DD1C7AFB41839F92DBAABCAF79FD8B",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/AirHelp",
+    "promo": "VISA10",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Trafft",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على تجربة مجانية لمدة 14 يومًا بالإضافة إلى خصم يصل إلى 60٪ (خصم 40٪ على الخطط الشهرية أو خصم 60٪ على الخطط السنوية) \r\nعندما تدفع باستخدام بطاقات...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-7-100-2.jpg?h=161&iar=0&w=361&hash=C6FA629ABB67BCDF329CE376EFC3F302",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Trafft",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Microsoft 365 by Holograph",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 5٪ على الاشتراكات السنوية لـ Microsoft 365 \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-3-100.jpg?h=161&iar=0&w=361&hash=DE3BB2078303B89B8B9C2F0FD569EB9C",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Microsoft-365-by-Holograph",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "مجلة هارفارد بزنس ريفيو",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 20٪ على اشتراك HBR Digital السنوي \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-9-100-1.jpg?h=161&iar=0&w=361&hash=7F5CF70B29FAE3A32ABA7628EFB8C033",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Harvard-Business-Review",
+    "promo": "RZPHBR20",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "GrabJobs",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 60٪ على أي خطة شهرية أو سنوية في GrabJobs \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-8-100-1.jpg?h=161&iar=0&w=361&hash=FA3E9AC6D47892FEA32718F3543B49A4",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/GrabJobs",
+    "promo": "VISA60CEMEA",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "LinkedIn Ads by Quick Digital",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 20٪ على رسوم إدارة إعلانات LinkedIn (حتى 900 دولار أمريكي) \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-9-100-2.jpg?h=161&iar=0&w=361&hash=183F5390A47CA90CE489255A235A70CF",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/LinkedIn-Ads-by-Quick-Digital",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "SkyRoam",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 20 دولار أمريكي على حزمة Solis Lite (تشمل بنك طاقة و5 جيجابايت من البيانات العالمية) \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-2-100-2.jpg?h=161&iar=0&w=361&hash=30DD6C5E6CD16F9C4B9C9F323208772B",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Skyroam",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Seventh Triangle (Shopify)",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على ما يصل إلى 4,299 دولار أمريكي من تقنيات وخدمات التسويق الخاصة بـ Shopify في Seventh Triangle \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الر...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-1-100-2.jpg?h=161&iar=0&w=361&hash=59E90249897CA7D3F310D00BEFC641CF",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Seventh-Triangle-Shopify",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Google Workspace by Holograph",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم يصل إلى 8٪ على Google Workspace \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-3-100.jpg?h=161&iar=0&w=361&hash=DE3BB2078303B89B8B9C2F0FD569EB9C",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Google-Workspace-by-Holograph",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Adobe Acrobat by Holograph",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على مزايا على فاتورتك الشهرية لـ AWS \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-2_1-100.jpg?h=161&iar=0&w=361&hash=5484E13D4D1B133741D2C33B4B617BA4",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/AWS-via-Holograph",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "PandaDoc",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على 100 مستند مجاني مع PandaDoc eSign \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-15-100-2.jpg?h=161&iar=0&w=361&hash=FAEAE6ABA91D58D90F85559A0C18B310",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/PandaDoc",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Asset ICT",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 25٪ على التدقيق في Asset ICT \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-17-100.jpg?h=161&iar=0&w=361&hash=42B7776743A72B949A1DBE56CE0C2870",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Asset-ICT",
+    "promo": "MANGRHBX854M",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Freedom",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 30٪ على أي خطة Freedom for Teams لمدة 12 شهرًا \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!.\r\n\r\nمكّن فريقك من البقاء مركزًا، ومن...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-21-100.jpg?h=161&iar=0&w=361&hash=E987C97715E28091A36A592246465F2B",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Freedom",
+    "promo": "VISA30",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "DocHub",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 20٪ على جميع الخطط السنوية في DocHub \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-6-100-1.jpg?h=161&iar=0&w=361&hash=FE06C14D232C4F3762F1322F89F67930",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/DocHub",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "فالكون كلاود",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "ضاعف رصيد حسابك في Falconcloud \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Vissa-Offers/Artboard-1-100-1.jpg?h=161&iar=0&w=361&hash=3300C111699915A03C95865ECAF6D356",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Falconcloud",
+    "promo": "VISA_CEMEA",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "edX",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 15٪ باستخدام Visa على الدورات الفردية في edX \r\nعندما تدفع باستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/ex.png?h=83&iar=0&w=159&hash=07ED28FC33BDCA57EF17FD329AB947A4",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/edX",
+    "promo": "VISA15",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Airalo",
+    "discount": "20%",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "استمتع بخصم 20% لدى Airalo\r\n مع بطاقات مصرف الراجحي.\r\n\r\nيسري العرض من 1 يوليو  الى 31 ديسمبر 2026 \r\n",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/Arajhi-Offers/Offers/2025/EID/114.png?h=161&iar=0&w=381&hash=F050B56850F1CB5CDD633E862C96CF87",
+    "link": "https://www.alrajhibank.com.sa/Personal/Offers/CardsOffers/Summer-offers/Airalo",
+    "promo": "ARB20",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Future Learn",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على خصم 20٪ على الدورات القصيرة في FutureLearn، \r\nباستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Future-Learn.png?h=54&iar=0&w=156&hash=75727CF4AA8F777A27305C4443009E7F",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Future-Learn",
+    "promo": "FUTURELEARN20",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "GetSmarter",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": " احصل على خصم 15٪ على الدورات القصيرة عبر الإنترنت من 2U GetSmarter، \r\nباستخدام بطاقات الأعمال من مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/getsmarter.png?h=58&iar=0&w=151&hash=6EC588C32BF284D141144A6E25B7302E",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/GetSmarter",
+    "promo": "2UESGSVISA15",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "Google Cloud",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "خصم يصل إلى 8 ٪ على خدمات منصة جوجل السحابية كاملة مع بطاقات أعمال مصرف الراجحي!",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/Google-Cloud.png?h=27&iar=0&w=168&hash=D2FFC1802657376958EF033249727A49",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/Google-Cloud",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
+  },
+  {
+    "store": "ResellerClub",
+    "discount": "",
+    "category": "ARBRevamp",
+    "expiry": "30/12/2026",
+    "description": "احصل على اسم نطاق (.IN، .NET، .ME، .COM أو .ONLINE) يبدأ من 1.49 دولار أمريكي/شهر، بالإضافة إلى أداة بناء موقع مجانية مكوّنة من 5 صفحات أو استضافة غير...",
+    "img": "https://www.alrajhibank.com.sa/-/media/Project/AlrajhiPWS/Shared/Home/Business/Business-Offers/ResellerClub.png?h=124&iar=0&w=250&hash=371FA74172ADF0439C7012FB40F387C9",
+    "link": "https://www.alrajhibank.com.sa/Business/Offers/Business-Card-Offers/ResellerClub",
+    "promo": "",
+    "_bank": "rajhi",
+    "_updated": "2026-12-29 09:18"
   }
 ]
